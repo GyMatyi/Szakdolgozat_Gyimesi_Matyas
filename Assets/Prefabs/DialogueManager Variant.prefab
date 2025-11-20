@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5515789711505904380
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1080800924387018423, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: dialogue.sentence.Array.data[0]
+      value: "A m\xE1sodik szinten..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1080800924387018423, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: dialogue.sentence.Array.data[1]
+      value: keruld ki a csapdakat
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 395.1405
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 298.08194
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.472652
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101097605047703902, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8144636774838057869, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}
+      propertyPath: m_Name
+      value: DialogueManager Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 53b96f63b3d317d4e8665a63d74e4cb5, type: 3}

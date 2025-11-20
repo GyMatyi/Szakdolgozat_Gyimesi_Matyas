@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2856268265791680660
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1399897866618630179}
+  - component: {fileID: 7944225624369589534}
+  m_Layer: 0
+  m_Name: PlayerBehaviorTracker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1399897866618630179
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2856268265791680660}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 64.00942, y: 3.2131426, z: -0.034993883}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7944225624369589534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2856268265791680660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 665f2aad512494241993f880d5b38245, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  memory:
+    attackCount: 0
+    defendCount: 0
+    moveCount: 0
+    totalActions: 0
+    averageReactionTime: 0
+    bossPhase2Reached: 0
+    bossPhase3Reached: 0
+  playerTransform: {fileID: 4667328455695907224, guid: 873ef139145f81340ba72a479f1ce58c, type: 3}
+  bossTransform: {fileID: 6155791855287988685, guid: a70bc201889272f4b9cf03f70fb68047, type: 3}
+  learningRange: 12

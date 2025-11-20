@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Coin
+  - Trap
+  - Key
+  - Heart
+  - Boss
+  - MovingPlatform
+  - Key3
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: 3
+    uniqueID: 1028790539
+    locked: 0
+  - name: 2
+    uniqueID: 1767968991
+    locked: 0
+  - name: 1
+    uniqueID: 2932204661
+    locked: 0
+  - name: BackTiles
+    uniqueID: 1991741721
+    locked: 0
+  - name: Tree
+    uniqueID: 3129257831
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 622967915
+    locked: 0
+  - name: Ceiling TrapLayer
+    uniqueID: 2392963519
+    locked: 0
+  - name: GroundTile
+    uniqueID: 1182518733
+    locked: 0
+  - name: Key
+    uniqueID: 2802804943
+    locked: 0
